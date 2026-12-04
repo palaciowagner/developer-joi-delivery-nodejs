@@ -8,7 +8,7 @@ description: Turn an issue or request into a refined user story with acceptance 
 Goal: an implementable, atomic story, agreed before any code is written.
 
 ## Steps
-0. Read the latest prompt in `docs/prompts/` (if any) and `docs/observations/discussion-notes.md`. Decisions and requirements there override your assumptions.
+0. Read the latest prompt in `docs/prompts/` (if any) and `docs/observations/notes/*.md`. Decisions and requirements there override your assumptions.
 1. **Draft** using the template below, based on the request and the codebase assessment.
 2. **Refine by questioning** ("grill me"): ask me the 3-5 most important open questions (ambiguous behavior, edge cases, scope boundaries, error cases). Wait for answers, then update the story.
 3. **Technical approach**: which files and layers change, what stays untouched, any trade-offs and the option chosen. Make it succint, no need to give very detailed technical design, just a "recipe" of what could be done. Actual technical paths should be done at the moment of implementing.

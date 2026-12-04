@@ -8,7 +8,7 @@ description: Pre-assess an unfamiliar codebase before changing it. Use at the st
 Goal: build an accurate, short picture of the codebase. Do not change any code.
 
 ## Steps
-0. If `docs/observations/OBSERVATIONS.md` exists, read it first. Treat it as my hypotheses: verify each one against the code and report where you agree or disagree.
+0. If `docs/observations/OBSERVATIONS.md` and files under `docs/observations/notes/` exist, read them first. Treat it as my hypotheses: verify each one against the code and report where you agree or disagree.
 1. List the top-level structure and identify language, framework, and build tool.
 2. Find the entry points (main, routes/controllers, handlers) and trace one request or flow end to end.
 3. Identify the layers (e.g. controller, service, repository) and the dependency direction between them.

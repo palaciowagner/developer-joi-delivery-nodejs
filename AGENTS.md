@@ -37,6 +37,14 @@ The Prompt step can be repeated before any phase, whenever my discussion notes c
 - The inventory flow is incomplete: `src/controllers/inventoryController.js` returns `{}` and `src/controllers/inventoryController.test.js` contains a placeholder test. `README.md` uses `storeid`, while the controller currently reads `storeId`; decide and update consistently rather than assuming the mismatch is intentional.
 
 ## Commands
+- **Agent workflow**: follow `commands/WORKFLOW.md` — show the phases and approval checkpoints.
+- **Assess**: follow `commands/assess.md` — assess the codebase and stop for confirmation.
+- **Prompt**: follow `commands/prompt.md` — generate a ready-to-run prompt in `docs/prompts/` and stop before running it.
+- **Story**: follow `commands/story.md` — refine the user story and stop for approval.
+- **Build**: follow `commands/build.md` — implement the approved story one acceptance criterion at a time with TDD.
+- **Review**: follow `commands/review.md` — review scope, tests, conventions, and the final diff.
+- These command prompts are plain project Markdown; invoke them by asking the agent to execute `assess`, `prompt`, `story`, `build`, or `review`, or by referencing the matching file directly. Run only one command at a time and obey its checkpoint.
+
 - Install: `npm install` (README requires Node v22)
 - Test once: `npm test -- --runInBand`
 - Test while changing: `npm run test-watch`
